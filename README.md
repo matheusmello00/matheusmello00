@@ -13,6 +13,8 @@
 <img src="https://img.shields.io/github/followers/matheusmello00?label=Followers&style=flat-square&color=1F9FA8" alt="Followers">
 <img src="https://img.shields.io/github/stars/matheusmello00/Product-and-Project-Manager-Skills?label=PM%20Skills%20%E2%98%85&style=flat-square&color=6D1A36" alt="PM Skills stars">
 <img src="https://img.shields.io/github/stars/matheusmello00/Agile-Delivery-Skills?label=Agile%20Skills%20%E2%98%85&style=flat-square&color=6B7B3A" alt="Agile Skills stars">
+<img src="https://img.shields.io/github/stars/matheusmello00/Agents-in-muse-ai?label=Agents%20%E2%98%85&style=flat-square&color=1F9FA8" alt="Agents stars">
+<img src="https://img.shields.io/github/stars/matheusmello00/Docs-for-webapps?label=Vibe%20Coding%20Docs%20%E2%98%85&style=flat-square&color=69192A" alt="Vibe Coding Docs stars">
 
 </div>
 
@@ -24,6 +26,8 @@
 |---|---|
 | Skills for **Product/Project Managers** (discovery, prioritization, specs) | [Product and Project Manager Skills](https://github.com/matheusmello00/Product-and-Project-Manager-Skills) |
 | Skills for **Agile Coaches** (facilitation, delivery, retros) | [Agile Delivery Skills](https://github.com/matheusmello00/Agile-Delivery-Skills) |
+| **Agent skills & gated automations** in Muse (outreach, applications, price gates) | [Agents in Muse AI](https://github.com/matheusmello00/Agents-in-muse-ai) |
+| **Vibe coding** project documentation (8 documents before the first line of code) | [Docs for Webapps](https://github.com/matheusmello00/Docs-for-webapps) |
 
 ## 🔭 Currently exploring
 
